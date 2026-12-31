@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "bundle": "offline-2026.12.25-0326",
+  "bundle": "offline-2026.12.31-0326",
   "upstream_tag": "main",
-  "generated_at": "2026-12-25T03:29:16Z",
+  "generated_at": "2026-12-31T03:29:57Z",
   "notes": "Pinned image digests for the offline bundle. The offline-bundle workflow rewrites this file when any digest moves; packaging pulls by digest so a tag move cannot change a bundle silently. The 'tls' section lists edge components that are bundled but only started under the 'tls' compose profile (when OFFLINE_TLS=1).",
   "images": [
     {
       "name": "relay",
       "ref": "ghcr.io/block/buzz:main",
-      "digest": "sha256:091bcfcef9b28bd69b271269d7a2cb3923866492a562cd649782a905a2944506"
+      "digest": "sha256:a340dd180464db9c204663fc461650df67c40738c2d63310562b671b2614ee28"
     },
     {
       "name": "postgres",
